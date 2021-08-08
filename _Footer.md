@@ -1,1 +1,1 @@
-**SpigotMC: **https://www.spigotmc.org/resources/futureholograms.94642/
+**SpigotMC:** https://www.spigotmc.org/resources/futureholograms.94642/
