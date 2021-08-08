@@ -25,5 +25,3 @@
 
 # Permissions:
 > futureholograms.admin **|** _Only to set and configure holograms._
-
-![Commands](https://www.spigotmc.org/attachments/upload_2021-7-24_22-35-28-png.638397/)
